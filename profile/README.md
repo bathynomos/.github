@@ -15,7 +15,7 @@ Hearth turns a PC into a games console. One interface, made for a television or 
 | Project | What it is |
 |---|---|
 | **[Hearth](https://github.com/hearth-console/hearth)** | The console system: home, library, settings and player profiles |
-| **[Hearth Cinema](https://github.com/hearth-console/hearth-cinema)** | Films and series from a USB drive or a Jellyfin server, and the server's live TV |
+| **[Hearth Cinema](https://github.com/hearth-console/hearth-apps)** | Films and series from a USB drive or a Jellyfin server, and the server's live TV |
 | **[Hearth Boxes](https://github.com/hearth-console/hearth-boxes)** | One home for the creatures you caught, across your games |
 | **[Hearth Recipes](https://github.com/hearth-console/hearth-recipes)** | Community recipes for open-source game engines, free games and apps, which Hearth cannot install yet |
 
