@@ -1,24 +1,44 @@
 <div align="center">
 
-# Hearth
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bathynomos/bathynomos/main/docs/images/name-on-dark.svg">
+  <img src="https://raw.githubusercontent.com/bathynomos/bathynomos/main/docs/images/name-on-light.svg" width="420" alt="BathynomOS">
+</picture>
+</p>
 
-**A game console operating system for the PC you already own.**
+**Turn a PC into a game console.**
 
-Turn it on, pick up a controller, play.
+[Website](https://bathynomos.github.io) · [Trailer](https://www.youtube.com/watch?v=su8ppSibioo) · [Source code](https://github.com/bathynomos/bathynomos)
 
-<img src="https://raw.githubusercontent.com/hearth-console/hearth/main/docs/images/home.png" width="860" alt="The home screen of Hearth: a row of game covers, the picture of the current player above it, and buttons for importing games, settings and power below it">
+<p><a href="https://github.com/bathynomos/bathynomos"><img src="https://raw.githubusercontent.com/bathynomos/bathynomos/main/docs/images/home.png" width="860" alt="The home screen of BathynomOS: a row of game covers, with buttons to add games, open the settings and power off below it"></a></p>
 
 </div>
 
-Hearth turns a PC into a games console. One interface, made for a television or a handheld, replaces the whole system. A controller is enough for everything, and the console works without a network.
+BathynomOS replaces the operating system of a PC, under a television or in your hands. Turn it on, pick up a controller, play: no desktop, no keyboard, no account, no network needed.
 
-| Project | What it is |
-|---|---|
-| **[Hearth](https://github.com/hearth-console/hearth)** | The console system: home, library, settings and player profiles |
-| **[Hearth Cinema](https://github.com/hearth-console/hearth-apps)** | Films and series from a USB drive or a Jellyfin server, and the server's live TV |
-| **[Hearth Boxes](https://github.com/hearth-console/hearth-boxes)** | One home for the creatures you caught, across your games |
-| **[Hearth Recipes](https://github.com/hearth-console/hearth-recipes)** | Community recipes for open-source game engines, free games and apps, which Hearth cannot install yet |
+It is free software, in development. The first version to install will be the beta.
 
-Everything here is in development. There is nothing to download yet, and Hearth has never been tried on a real PC or handheld. The [project status](https://github.com/hearth-console/hearth#project-status) says what works today, and [CONTRIBUTING.md](https://github.com/hearth-console/hearth/blob/main/CONTRIBUTING.md) is the place to start if you want to help.
+### Its apps, to use today
 
-The code is free software under the GPL-3.0-or-later. Hearth comes without games or films: you bring your own.
+They are made for the console, and also run without it.
+
+| | App | For | Runs on |
+|:-:|---|---|---|
+| <img src="https://raw.githubusercontent.com/bathynomos/bathynomos-apps/main/packaging/linux/bathynomos-cinema.svg" width="48" alt=""> | **[Cinema](https://github.com/bathynomos/bathynomos-apps/blob/main/docs/cinema.md)** | Your films, your series and live TV | Android, Windows, Linux |
+| <img src="https://raw.githubusercontent.com/bathynomos/bathynomos-apps/main/reader/packaging/linux/bathynomos-reader.svg" width="48" alt=""> | **[Reader](https://github.com/bathynomos/bathynomos-apps/blob/main/reader/README.md)** | Your comics, manga and novels | Android, Linux, Kindle |
+| <img src="https://raw.githubusercontent.com/bathynomos/bathynomos-apps/main/music/packaging/linux/bathynomos-music.svg" width="48" alt=""> | **[Music](https://github.com/bathynomos/bathynomos-apps/blob/main/music/README.md)** | Your albums and playlists | Android, Linux |
+
+[**Download the apps**](https://github.com/bathynomos/bathynomos-apps#download)
+
+### Also here
+
+- **[Boxes](https://github.com/bathynomos/bathynomos-boxes)**, one home for the creatures you caught, across your games. In development.
+- **[Recipes](https://github.com/bathynomos/bathynomos-recipes)**, by the community, to install free games and rebuilt engines on BathynomOS.
+
+<div align="center">
+<br>
+
+[YouTube](https://www.youtube.com/@BathynomOS) · [X](https://x.com/BathynomOS) · [Bluesky](https://bsky.app/profile/bathynomos.bsky.social)
+
+</div>
