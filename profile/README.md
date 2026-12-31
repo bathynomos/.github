@@ -27,7 +27,7 @@ They are made for the console, and also run without it.
 |:-:|---|---|---|
 | <img src="https://raw.githubusercontent.com/bathynomos/bathynomos-apps/main/packaging/linux/bathynomos-cinema.svg" width="48" alt=""> | **[Cinema](https://github.com/bathynomos/bathynomos-apps/blob/main/docs/cinema.md)** | Your films, your series and live TV | Android, Windows, Linux |
 | <img src="https://raw.githubusercontent.com/bathynomos/bathynomos-apps/main/reader/packaging/linux/bathynomos-reader.svg" width="48" alt=""> | **[Reader](https://github.com/bathynomos/bathynomos-apps/blob/main/reader/README.md)** | Your comics, manga and novels | Android, Linux, Kindle |
-| <img src="https://raw.githubusercontent.com/bathynomos/bathynomos-apps/main/music/packaging/linux/bathynomos-music.svg" width="48" alt=""> | **[Music](https://github.com/bathynomos/bathynomos-apps/blob/main/music/README.md)** | Your albums and playlists | Android, Linux |
+| <img src="https://raw.githubusercontent.com/bathynomos/bathynomos-apps/main/audio/packaging/linux/bathynomos-audio.svg" width="48" alt=""> | **[Audio](https://github.com/bathynomos/bathynomos-apps/blob/main/audio/README.md)** | Your music and your audiobooks | Android, Linux |
 
 [**Download the apps**](https://github.com/bathynomos/bathynomos-apps#download)
 
